@@ -1,0 +1,65 @@
+/* ACTIVE feature on right */
+.fs-list-item.active {
+  border-color: #e5f0ff !important;
+  background: #f7fbff !important;
+  font-weight: 700 !important;
+  color: var(--blue) !important;
+}
+
+.fs-list-item.active .bar {
+  background: var(--blue) !important;
+}
+
+.fs-list-item.active .text {
+  color: var(--blue) !important;
+}
+
+/* spacing adjustments */
+.fs-heading {
+  margin: 0 0 20px !important;
+  font-size: 24px !important;
+  font-weight: 700 !important;
+}
+
+.fs-bullets li {
+  margin: 0.7rem 0 !important;
+  line-height: 1.6 !important;
+  font-size: 15px !important;
+  color: #333 !important;
+}
+
+/* arrows */
+.fs-arrows {
+  margin-top: 24px !important;
+  gap: 18px !important;
+}
+
+.fs-arrows button {
+  width: 46px !important;
+  height: 38px !important;
+  border-radius: 10px !important;
+  border: 1px solid #dcdcdc !important;
+  background: #fff !important;
+  font-size: 18px !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--blue) !important;
+  transition: all 0.2s ease !important;
+}
+
+.fs-arrows button:hover {
+  background: #f0f7ff !important;
+}
+
+/* list */
+.fs-list {
+  gap: 1rem !important;
+}
+
+.fs-list-item {
+  padding: 1rem 1.2rem !important;
+  gap: 14px !important;
+  font-size: 15px !important;
+}
